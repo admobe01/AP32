@@ -1,0 +1,39 @@
+1.
+
+grep -h agujero anillo.txt
+
+2.
+
+$ grep -i agujero anillo.txt
+
+3.
+
+$ grep -w anillo anillo.txt
+
+4.
+
+$ grep -Inv anillo anillo.txt
+
+5.
+
+$ grep -n ^Frodo anillo.txt
+
+6.
+
+$ grep -n Mordor.$ anillo.txt
+
+7.
+
+$ grep ['q','f']ue anillo.txt
+
+8.
+
+$  grep -B 2 elfo anillo.txt
+
+9.
+
+$ grep -A 1 compañía anillo.txt
+
+10.
+
+$ grep Gandalf anillo.txt| grep Gris anillo.txt
